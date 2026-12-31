@@ -54,9 +54,149 @@
   margin-bottom: var(--space-5);
 }
 
+.about-wrapper {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: var(--space-5);
+}
+
+.about-image img {
+  width: 100%;
+  transform: rotate(-1deg);
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+}
+.about-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  z-index: -1;
+}
+.about-image {
+  position: relative;
+  display: block;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.about-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--space-4);
+}
+.about-description {
+  color: var(--color-text-muted);
+  max-width: 40ch;
+}
+.about-cta {
+  display: inline-flex;
+  padding-inline: var(--space-6);
+  padding-block: var(--space-4);
+  border-radius: var(--radius-lg);
+  transition: background-color var(--duration) var(--ease);
+  background: inherit;
+  color: var(--color-text);
+  border: var(--border-width) solid var(--color-border);
+  width: fit-content;
+}
+.about-cta:hover {
+  background: var(--color-surface-alt);
+}
+
+.highlight {
+  position: relative;
+  display: inline-block;
+  isolation: isolate;
+}
+
+.highlight::after {
+  content: "";
+  z-index: -1;
+  position: absolute;
+  inset: 0.05em -1rem;
+  background-color: var(--color-accent);
+  clip-path: polygon(0% 0%, 100% 0%, 94% 50%, 100% 100%, 0% 100%, 6% 50%);
+}
+.about-content .section-heading {
+  font-size: var(--text-xl);
+}
+
+.whyus-wrapper {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-6);
+}
+.whyus-wrapper .section-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  margin: 0;
+}
+.whyus-wrapper .sticky-heading {
+  position: sticky;
+  top: clamp(5rem, 5rem + 1.5vw, 8rem);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+.whyus-intro {
+  color: var(--color-text-muted);
+  font-size: var(--text-lg);
+  max-width: 40ch;
+}
+.whyus-image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+}
+
+.whyus-card-title {
+  font-size: var(--text-xl);
+}
+.whyus-card {
+  display: grid;
+  background-color: var(--color-surface);
+  border-left: var(--border-width-strong) solid var(--color-primary);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  gap: var(--space-3);
+  box-shadow:
+    0 2px 6px rgba(45, 24, 16, 0.03),
+    0 12px 28px -6px rgba(208, 56, 30, 0.08);
+  transition:
+    transform 250ms ease,
+    box-shadow 250ms ease;
+}
+
+.whyus-card svg {
+  width: 35px;
+  height: 35px;
+}
+.whyus-cards {
+  display: grid;
+  gap: var(--space-5);
+}
+.whyus-card-description {
+  color: var(--color-text-muted);
+}
 @media screen and (max-width: 48rem) {
-  .hero-wrapper {
+  .hero-wrapper,
+  .about-wrapper {
     grid-template-columns: 1fr;
+  }
+  .about-wrapper .section-title {
+    font-size: var(--text-3xl);
+  }
+  .about-description {
+    max-width: 100%;
+    font-size: var(--text-lg);
   }
   .hero-content {
     text-align: center;
@@ -70,7 +210,8 @@
   }
 }
 @media screen and (max-width: 600px) {
-  .section-title {
+  .section-title,
+  .about-description {
     text-align: center;
     width: 100%;
   }
@@ -80,5 +221,37 @@
   .bestsellers-mobile-cta {
     display: inline-flex;
     width: 100%;
+  }
+  .about-cta {
+    margin-inline: auto;
+  }
+}
+@media screen and (max-width: 400px) {
+  .about-wrapper {
+    grid-template-columns: 1fr;
+  }
+}
+@media screen and (max-width: 56rem) {
+  .whyus-wrapper {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-5);
+  }
+  .whyus-wrapper .sticky-heading {
+    position: static;
+    align-items: center;
+    text-align: center;
+  }
+  .whyus-wrapper .section-title {
+    text-align: center;
+    text-wrap: balance;
+  }
+}
+@media screen and (max-width: 600px) {
+  .whyus-card {
+    padding: var(--space-4);
+  }
+  .whyus-intro,
+  .whyus-wrapper .sticky-heading .btn {
+    display: none;
   }
 }
