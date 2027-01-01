@@ -203,6 +203,7 @@ li {
   --duration: 160ms;
   --ease: cubic-bezier(0.2, 0, 0, 1);
   scrollbar-color: var(--basil-700) var(--sage-100);
+  --scroll-padding-top: clamp(4.375rem, 4.0625rem + 1.389vw, 5.3125rem);
 }
 @media (min-width: 768px) {
   :root {
@@ -212,7 +213,8 @@ li {
 }
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: clamp(4.375rem, 4.0625rem + 1.389vw, 5.3125rem);
+  scroll-padding-top: var(--scroll-padding-top);
+  
 }
 body {
   background: var(--color-bg);
@@ -321,4 +323,7 @@ section {
 ::selection {
   background: var(--color-accent);
   color: var(--color-text);
+}
+.nav-link[aria-current="page"] {
+  color: var(--color-primary);
 }

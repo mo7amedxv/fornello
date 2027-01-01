@@ -1,0 +1,14 @@
+.page-hero {
+  --color-focus: var(--color-accent);
+  background: var(--color-primary);
+  color: var(--color-text-on-dark);
+  padding-block: var(--space-7);
+  text-align: center;
+  overflow: hidden;
+}
+.page-hero p {
+  max-width: var(--measure);
+  margin: var(--space-3) auto 0;
+  color: var(--color-text-on-primary-muted);
+  font-size: var(--text-lg);
+}

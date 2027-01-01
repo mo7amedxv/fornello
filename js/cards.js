@@ -3,7 +3,7 @@ function createCard(product) {
     <article class="card">
       <img
         src="${product.image}"
-        alt="${product.name} pizza"
+        alt="${product.name}"
         width="600"
         height="600"
         loading="lazy"

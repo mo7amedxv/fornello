@@ -2,7 +2,7 @@ const products = [
   {
     id: 1,
     name: "Margherita",
-    description: "Tomato sauce, mozzarella and fresh basil",
+    description: "Tomato, mozzarella and fresh basil",
     price: 150,
     image: "images/products/margherita.webp",
     featured: true,
@@ -11,7 +11,7 @@ const products = [
   {
     id: 2,
     name: "Pepperoni",
-    description: "Tomato sauce, mozzarella and beef pepperoni",
+    description: "Mozzarella and beef pepperoni",
     price: 160,
     image: "images/products/pepperoni.webp",
     featured: true,
@@ -20,7 +20,7 @@ const products = [
   {
     id: 3,
     name: "Chicken BBQ",
-    description: "BBQ sauce, grilled chicken, mozzarella and fresh parsley",
+    description: "BBQ sauce, grilled chicken and parsley",
     price: 170,
     image: "images/products/bbq-chicken.webp",
     featured: true,
@@ -29,7 +29,7 @@ const products = [
   {
     id: 4,
     name: "Vegetable",
-    description: "Mozzarella, peppers, olives, mushrooms and onion",
+    description: "Peppers, olives, mushrooms and onion",
     price: 150,
     image: "images/products/vegetable.webp",
     featured: true,
@@ -38,7 +38,7 @@ const products = [
   {
     id: 5,
     name: "Mushroom",
-    description: "Tomato sauce, mozzarella, mushrooms and fresh herbs",
+    description: "Mozzarella, mushrooms and herbs",
     price: 160,
     image: "images/products/mushroom.webp",
     featured: false,
@@ -47,8 +47,7 @@ const products = [
   {
     id: 6,
     name: "Garlic Bread",
-    description:
-      "Toasted bread slices with garlic butter, melted cheese and fresh herbs",
+    description: "Garlic butter, melted cheese and herbs",
     price: 90,
     image: "images/products/garlic-bread.webp",
     featured: false,
@@ -57,7 +56,7 @@ const products = [
   {
     id: 7,
     name: "Four Cheese",
-    description: "Four-cheese blend with oregano",
+    description: "Four cheeses with oregano",
     price: 180,
     image: "images/products/four-cheese.webp",
     featured: false,
@@ -66,7 +65,7 @@ const products = [
   {
     id: 8,
     name: "Salami",
-    description: "Tomato sauce, mozzarella, beef salami and parsley",
+    description: "Mozzarella, beef salami and parsley",
     price: 170,
     image: "images/products/salami.webp",
     featured: false,
@@ -75,7 +74,7 @@ const products = [
   {
     id: 9,
     name: "Potato Wedges",
-    description: "Seasoned oven-baked potato wedges",
+    description: "Seasoned and oven-baked",
     price: 100,
     image: "images/products/potato-wedges.webp",
     featured: false,
@@ -84,7 +83,7 @@ const products = [
   {
     id: 10,
     name: "Soft Drink",
-    description: "Chilled 330 ml sparkling soda",
+    description: "Chilled 330 ml soda",
     price: 40,
     image: "images/products/soft-drink.webp",
     featured: false,
@@ -93,7 +92,7 @@ const products = [
   {
     id: 11,
     name: "Water",
-    description: "Chilled still mineral water",
+    description: "Chilled still water",
     price: 25,
     image: "images/products/water.webp",
     featured: false,
@@ -102,8 +101,7 @@ const products = [
   {
     id: 12,
     name: "Chicken Supreme",
-    description:
-      "Chicken, beef pepperoni, mushrooms, olives, peppers and red onion",
+    description: "Chicken, pepperoni and mixed veggies",
     price: 180,
     image: "images/products/supreme.webp",
     featured: false,
