@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cart | Fornello</title>
+    <meta name="description" content="Review your Fornello order." />
+    <link rel="icon" href="icons/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="icons/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+    <link rel="manifest" href="icons/site.webmanifest" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/page-hero.css" />
+    <link rel="stylesheet" href="css/cart.css" />
+  </head>
+  <body>
+    <header id="header">
+      <div class="container header-wrapper">
+        <a href="index.html" class="logo">Fornello</a>
+        <nav class="nav" id="main-nav" aria-label="Main">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="index.html">Home</a></li>
+            <li>
+              <a class="nav-link" href="menu.html">Menu</a>
+            </li>
+            <li><a class="nav-link" href="index.html#about">About</a></li>
+            <li><a class="nav-link" href="index.html#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="header-actions">
+          <a
+            href="cart.html"
+            class="cart-link"
+            aria-label="View cart"
+            aria-current="page"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="32"
+              height="32"
+              fill="currentColor"
+              viewBox="0 0 256 256"
+            >
+              <path
+                d="M230.14,58.87A8,8,0,0,0,224,56H62.68L56.6,22.57A8,8,0,0,0,48.73,16H24a8,8,0,0,0,0,16h18L67.56,172.29a24,24,0,0,0,5.33,11.27,28,28,0,1,0,44.4,8.44h45.42A27.75,27.75,0,0,0,160,204a28,28,0,1,0,28-28H91.17a8,8,0,0,1-7.87-6.57L80.13,152h116a24,24,0,0,0,23.61-19.71l12.16-66.86A8,8,0,0,0,230.14,58.87ZM104,204a12,12,0,1,1-12-12A12,12,0,0,1,104,204Zm96,0a12,12,0,1,1-12-12A12,12,0,0,1,200,204Zm4-74.57A8,8,0,0,1,196.1,136H77.22L65.59,72H214.41Z"
+              ></path>
+            </svg>
+            <span class="cart-count"></span>
+          </a>
+          <a href="menu.html" class="btn btn-sm header-cta">Order Now</a>
+        </div>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+    <main id="main">
+      <section class="page-hero cart-hero">
+        <div class="container">
+          <h1>Your cart</h1>
+        </div>
+      </section>
+      <div class="container cart">
+        <noscript><p>Your cart needs JavaScript to load.</p></noscript>
+        <p class="cart-announcer visually-hidden" role="status"></p>
+        <div class="cart-notice"></div>
+
+        <div class="cart-layout" hidden>
+          <section class="cart-items" aria-labelledby="cart-items-title">
+            <div class="cart-items-head">
+              <h2 id="cart-items-title">Your order</h2>
+              <button type="button" class="cart-text-btn" data-action="clear">
+                Clear cart
+              </button>
+            </div>
+            <ul class="cart-list"></ul>
+            <a href="menu.html" class="cart-more">+ Add more from the menu</a>
+          </section>
+
+          <div class="cart-summary">
+            <div class="cart-summary-lines">
+              <h2>Order summary</h2>
+              <dl>
+                <div class="cart-summary-row">
+                  <dt data-subtotal-label>Subtotal</dt>
+                  <dd data-subtotal></dd>
+                </div>
+              </dl>
+              <p class="cart-note">
+                Delivery isn't included. Your cart isn't sent automatically, so
+                tell us your order in the WhatsApp chat.
+              </p>
+            </div>
+            <div class="cart-checkout">
+              <p class="cart-total">
+                <span>Total</span>
+                <strong data-total></strong>
+              </p>
+              <a
+                href="https://wa.me/201221121083"
+                class="btn"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Order on WhatsApp</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="cart-empty" hidden>
+          <img
+            src="images/products/pepperoni.webp"
+            alt=""
+            width="600"
+            height="600"
+          />
+          <h2>Nothing in the oven yet</h2>
+          <p>Your cart is empty. Pick a pizza and it will show up here.</p>
+          <a href="menu.html" class="btn">Browse the menu</a>
+        </div>
+      </div>
+    </main>
+    <footer id="footer">
+      <div class="container footer-wrapper">
+        <div class="about-brand">
+          <a href="index.html" class="logo footer-logo">Fornello</a>
+          <p class="brand-description">
+            Fresh, hot pizza delivered to your doorstep in Alexandria.
+          </p>
+        </div>
+        <div class="footer-links">
+          <h3 class="footer-title">Explore</h3>
+          <ul class="footer-list">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="menu.html" class="footer-link">Menu</a></li>
+            <li><a href="index.html#about" class="footer-link">About</a></li>
+            <li>
+              <a href="index.html#contact" class="footer-link">Contact</a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h3 class="footer-title">Contact Us</h3>
+          <p class="footer-description">
+            Call us at
+            <a href="tel:+201221121083" class="footer-link">+201221121083</a>
+          </p>
+          <p class="footer-description">
+            Or order on WhatsApp:
+            <a
+              href="https://wa.me/201221121083"
+              class="footer-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Chat Now</a
+            >
+          </p>
+        </div>
+        <div class="footer-social">
+          <h3 class="footer-title">Social Media</h3>
+          <ul class="social-list">
+            <li>
+              <a
+                href="#"
+                rel="noopener noreferrer"
+                class="social-link"
+                aria-label="Facebook"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="32"
+                  height="32"
+                  fill="currentColor"
+                  viewBox="0 0 256 256"
+                >
+                  <path
+                    d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm8,191.63V152h24a8,8,0,0,0,0-16H136V112a16,16,0,0,1,16-16h16a8,8,0,0,0,0-16H152a32,32,0,0,0-32,32v24H96a8,8,0,0,0,0,16h24v63.63a88,88,0,1,1,16,0Z"
+                  ></path>
+                </svg>
+                Facebook
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.instagram.com/mohamed.webdev"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link"
+                aria-label="Instagram"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="32"
+                  height="32"
+                  fill="currentColor"
+                  viewBox="0 0 256 256"
+                >
+                  <path
+                    d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160ZM176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24Zm40,152a40,40,0,0,1-40,40H80a40,40,0,0,1-40-40V80A40,40,0,0,1,80,40h96a40,40,0,0,1,40,40ZM192,76a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z"
+                  ></path>
+                </svg>
+                Instagram
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <p class="container footer-bottom">
+        © 2027 Fornello. All rights reserved.
+      </p>
+    </footer>
+    <script src="js/layout.js" defer></script>
+    <script src="js/data.js" defer></script>
+    <script src="js/cart.js" defer></script>
+    <script src="js/cart-page.js" defer></script>
+  </body>
+</html>
