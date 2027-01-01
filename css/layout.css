@@ -92,9 +92,10 @@
     pointer-events: none;
     position: absolute;
     top: 100%;
-    left: 0;
+    inset-inline-start: 0;
     width: 100%;
-    height: calc(100svh - 100%);
+    height: calc(100dvh - 100%);
+    overscroll-behavior: contain;
     overflow-y: auto;
     padding: var(--space-4) var(--gutter);
     background-color: var(--color-surface);
@@ -126,7 +127,7 @@
   }
 
   .header-actions {
-    margin-left: auto;
+    margin-inline-start: auto;
   }
 }
 #footer {

@@ -177,7 +177,7 @@
 .whyus-card {
   display: grid;
   background-color: var(--color-surface);
-  border-left: var(--border-width-strong) solid var(--color-primary);
+  border-inline-start: var(--border-width-strong) solid var(--color-primary);
   border-radius: var(--radius-lg);
   padding: var(--space-5);
   gap: var(--space-3);
@@ -243,13 +243,11 @@
   outline-color: var(--color-accent);
 }
 
-
-
 @media screen and (max-width: 48rem) {
   .hero-image {
     width: 120%;
     max-width: none;
-    margin-left: -10%;
+    margin-inline-start: -10%;
   }
   .hero-description {
     font-size: var(--text-lg);

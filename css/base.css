@@ -202,6 +202,7 @@ li {
   --control-height-sm: 2.75rem;
   --duration: 160ms;
   --ease: cubic-bezier(0.2, 0, 0, 1);
+  scrollbar-color: var(--basil-700) var(--sage-100);
 }
 @media (min-width: 768px) {
   :root {
@@ -316,4 +317,8 @@ section {
   color: var(--color-text-muted);
   border-color: var(--color-border);
   transform: none;
+}
+::selection {
+  background: var(--color-accent);
+  color: var(--color-text);
 }
