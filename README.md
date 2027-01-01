@@ -10,11 +10,15 @@ A responsive website for a pizza restaurant in Alexandria, built toward a multi-
 
 Fornello is a pizza e-commerce website designed to take a customer from browsing the menu to ordering on WhatsApp.
 
-The first stage is a responsive landing page that presents the brand, its popular pizzas, what sets it apart, its story and how to get in touch.
+## Current features
+
+- A responsive landing page with the brand, popular pizzas, what sets it apart, its story and contact details
+- A full menu page with category filters
+- Product cards generated from a single JavaScript data file
+- A shared hero style for inner pages
 
 ## Planned features
 
-- A full menu with category filters
 - A page for each product, with options and suggested items
 - A shopping cart that saves selections while customers browse
 - WhatsApp checkout that turns the cart and delivery details into a ready-to-send message
@@ -31,13 +35,22 @@ The first stage is a responsive landing page that presents the brand, its popula
 ```
 fornello/
 ├── index.html
+├── menu.html
 ├── css/
 │   ├── base.css
 │   ├── layout.css
+│   ├── page-hero.css
 │   ├── cards.css
-│   └── style.css
+│   ├── style.css       # home page
+│   └── menu.css        # menu page
 ├── js/
-│   └── layout.js
+│   ├── layout.js       # mobile navigation
+│   ├── data.js         # products
+│   ├── cards.js        # product card template
+│   ├── home.js         # featured products
+│   └── menu.js         # menu sections and filters
+├── fonts/
+├── icons/
 └── images/
 ```
 
