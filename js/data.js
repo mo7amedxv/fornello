@@ -6,6 +6,7 @@ const products = [
     price: 150,
     image: "images/products/margherita.webp",
     featured: true,
+    category: "vegetarian",
   },
   {
     id: 2,
@@ -14,6 +15,7 @@ const products = [
     price: 160,
     image: "images/products/pepperoni.webp",
     featured: true,
+    category: "beef",
   },
   {
     id: 3,
@@ -22,6 +24,7 @@ const products = [
     price: 170,
     image: "images/products/bbq-chicken.webp",
     featured: true,
+    category: "chicken",
   },
   {
     id: 4,
@@ -30,5 +33,6 @@ const products = [
     price: 150,
     image: "images/products/vegetable.webp",
     featured: true,
+    category: "vegetarian",
   },
 ];
