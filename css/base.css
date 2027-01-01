@@ -129,6 +129,7 @@ li {
   --flour-50: #f8f9f5;
   --white: #ffffff;
   --sage-100: #e9eee4;
+  --sage-200: #dee5d8;
   --sage-300: #d3dccd;
   --sage-600: #6f7f70;
   --ink-900: #1b231e;
@@ -152,6 +153,7 @@ li {
   --color-text-muted: var(--ink-600);
   --color-text-on-dark: var(--flour-50);
   --color-text-on-dark-muted: #bccdc1;
+  --color-text-on-primary-muted: #fbe0da;
   --color-error: var(--tomato-700);
   --color-success: var(--basil-700);
   --color-focus: var(--basil-700);
