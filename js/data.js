@@ -74,15 +74,6 @@ const products = [
   },
   {
     id: 9,
-    name: "Garlic Bread Slices",
-    description: "Crispy toasted garlic bread slices",
-    price: 90,
-    image: "images/products/garlic-bread.webp",
-    featured: false,
-    category: "sides",
-  },
-  {
-    id: 10,
     name: "Potato Wedges",
     description: "Seasoned oven-baked potato wedges",
     price: 100,
@@ -91,7 +82,7 @@ const products = [
     category: "sides",
   },
   {
-    id: 11,
+    id: 10,
     name: "Soft Drink",
     description: "Chilled 330 ml sparkling soda",
     price: 40,
@@ -100,7 +91,7 @@ const products = [
     category: "drinks",
   },
   {
-    id: 12,
+    id: 11,
     name: "Water",
     description: "Chilled still mineral water",
     price: 25,
@@ -109,7 +100,7 @@ const products = [
     category: "drinks",
   },
   {
-    id: 13,
+    id: 12,
     name: "Chicken Supreme",
     description:
       "Chicken, beef pepperoni, mushrooms, olives, peppers and red onion",
